@@ -43,6 +43,8 @@ These games were created as part of the original 2012-2013 LPC competition.
 
 * **Dungeon Tactics** ([IndieDB Page](https://www.indiedb.com/games/dungeon-tactics)) — Skirmish RPG that incorporates LPC sprites into a 3D game. Initial version needs to be compiled from source. Continued development for a few more versions after the initial competition release.
 
+* **Farm Taken Over** — Endless defence web game built with HTML5 and JavaScript. Based on a graphic novel (Three Shadows, by Cyril Pedrosa) and a short story (House Taken Over, by Julio Cortazar). Aimed to create a sense of building suspense. This was previously considered lost, but Jvr2022 discovered and restored playability of a commit from July 2012 [preserved in the Software Heritage Archive](https://archive.softwareheritage.org/browse/revision/4d30f7d36f82781b345686a430f9f8f7aa202ce6/)! You can download the working version on the [Internet Archive here](https://archive.org/details/farm-taken-over-2012). 
+
 * **Laurelia's Polymorphable Citiziens** ([OGA File](https://opengameart.org/content/laurelias-polymorphable-citizens-0)) ([Github](https://github.com/pennomi/polymorphable)) — Action RPG using the FLARE engine, won second place in the teams competition. Players can polymorph into different shapes to overcome obstacles in a metroidvania style. FLARE engine developers contributed some code to this game's fork of the engine and vice-versa.
 
 * **Lurking Patrol Comrades/Source of Tales** ([Repositories](https://opengameart.org/content/lurking-patrol-comrades)) ([Website](http://www.sourceoftales.org/)) — MMORPG that uses the same client as The Mana World. Won the Grand Prize in the original LPC competition and continued development under the second name listed, but the website seems to have gone inactive shortly afterwards.
@@ -71,9 +73,7 @@ These games were created as part of the original 2012-2013 LPC competition.
 
 Original LPC Projects — Lost Media
 ------------
-These games were created as part of the original 2012-2013 LPC competition, but have since become unavailable due to websites shutting down or file sharing links no longer working. Whenever possible, surviving media is linked below. A few projects lost without any information remaining (incl. name) are not mentioned.
-
-* **Farm Taken Over** — Endless defence web game built with HTML5 and JavaScript. Based on a graphic novel (Three Shadows, by Cyril Pedrosa) and a short story (House Taken Over, by Julio Cortazar). Aimed to create a sense of building suspense.
+These games were created as part of the original 2012-2013 LPC competition, but have since become unavailable due to websites shutting down or file sharing links no longer working. Whenever possible, surviving media is linked below. A few projects lost without any information remaining (incl. name) are not mentioned. Farm Taken Over was previously here, but has been rediscovered by Jvr2022!
 
 * **Unsealed: Whispers of Wisdom** — Action RPG. A 2.0 version was being worked on at some point. Author uploaded some original LPC-styled assets used in the game, those are still up on [their OGA page](https://opengameart.org/users/nushio).
   
